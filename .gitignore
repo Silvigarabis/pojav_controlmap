@@ -2,3 +2,5 @@ dist/
 controlmap/
 .tmp/
 src/toYaml/
+node_modules/
+
