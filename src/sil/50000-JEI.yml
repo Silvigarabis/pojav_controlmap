@@ -7,7 +7,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width} + ${width} + ${margin}
+        dynamicX: 0.8 * ${screen_width} + ${width} + ${margin}
         dynamicY: ${bottom} - (${height} + ${margin})
         height: 30
         isDynamicBtn: false
@@ -29,7 +29,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width}
+        dynamicX: 0.8 * ${screen_width}
         dynamicY: ${bottom} - (${height} + ${margin})
         height: 30
         isDynamicBtn: false
@@ -51,7 +51,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width}
+        dynamicX: 0.8 * ${screen_width}
         dynamicY: ${bottom} - 2 * (${height} + ${margin})
         height: 30
         isDynamicBtn: false
@@ -73,7 +73,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width} + 2 * (${width} + ${margin})
+        dynamicX: 0.8 * ${screen_width} + 2 * (${width} + ${margin})
         dynamicY: ${bottom} - (${height} + ${margin})
         height: 30
         isDynamicBtn: false
@@ -95,7 +95,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width} + ${width} + ${margin}
+        dynamicX: 0.8 * ${screen_width} + ${width} + ${margin}
         dynamicY: ${bottom}
         height: 30
         isDynamicBtn: false
@@ -117,7 +117,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width} + 2 * (${width} + ${margin})
+        dynamicX: 0.8 * ${screen_width} + 2 * (${width} + ${margin})
         dynamicY: ${bottom}
         height: 30
         isDynamicBtn: false
@@ -139,7 +139,7 @@ mDrawerDataList:
         cornerRadius: 0
         displayInGame: true
         displayInMenu: true
-        dynamicX: 0.7 * ${screen_width} + ${width} + ${margin}
+        dynamicX: 0.8 * ${screen_width} + ${width} + ${margin}
         dynamicY: ${bottom} - 2 * (${height} + ${margin})
         height: 30
         isDynamicBtn: false
@@ -163,7 +163,7 @@ mDrawerDataList:
       cornerRadius: 0
       displayInGame: false
       displayInMenu: true
-      dynamicX: 0.7 * ${screen_width}
+      dynamicX: 0.8 * ${screen_width}
       dynamicY: ${bottom}
       height: 30
       isDynamicBtn: false

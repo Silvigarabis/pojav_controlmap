@@ -6,7 +6,7 @@ cp -r src/* dist/
 
 # build sil keymap
 
-output=dist/sil_v3.2.yml
+output=dist/sil_v3.3.1.yml
 
 files=($(cat sil.txt))
 for ((i=0; i< ${#files[*]}; i++)); do

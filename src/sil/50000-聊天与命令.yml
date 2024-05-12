@@ -29,7 +29,7 @@ mDrawerDataList:
     properties:
       bgColor: 1291845632
       cornerRadius: 0
-      displayInGame: true
+      displayInGame: false
       displayInMenu: true
       dynamicX: 0.181 * ${screen_width}
       dynamicY: px(50) / 100.0 * ${preferred_scale}
