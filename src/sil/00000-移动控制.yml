@@ -21,7 +21,7 @@ mControlDataList:
       - 0
       - 0
     name: ◸
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -43,7 +43,7 @@ mControlDataList:
       - 0
       - 0
     name: △
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -64,7 +64,7 @@ mControlDataList:
       - 0
       - 0
     name: ◹
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -86,7 +86,7 @@ mControlDataList:
       - 0
       - 0
     name: ◁
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -109,7 +109,7 @@ mControlDataList:
       - 0
       - 0
     name: ◌
-    opacity: 1
+    opacity: 0.0
     strokeColor: -1
     strokeWidth: 0
     isDynamicBtn: false
@@ -130,7 +130,7 @@ mControlDataList:
       - 0
       - 0
     name: ▷
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -152,7 +152,7 @@ mControlDataList:
       - 0
       - 0
     name: ◺
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -174,7 +174,7 @@ mControlDataList:
       - 0
       - 0
     name: ▽
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -196,7 +196,7 @@ mControlDataList:
       - 0
       - 0
     name: ◿
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -218,7 +218,7 @@ mControlDataList:
       - 0
       - 0
     name: ▣
-    opacity: 1
+    opacity: 0.5
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0

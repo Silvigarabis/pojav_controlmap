@@ -17,7 +17,7 @@ mControlDataList:
       - 0
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -39,7 +39,7 @@ mControlDataList:
       - 0
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -61,7 +61,7 @@ mControlDataList:
       - 0
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -83,7 +83,7 @@ mControlDataList:
       - -9
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -105,7 +105,7 @@ mControlDataList:
       - 0
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -128,7 +128,7 @@ mControlDataList:
       - 84
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -150,7 +150,7 @@ mControlDataList:
       - 0
       - 0
       - 0
-    opacity: 1
+    opacity: 0.27
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0

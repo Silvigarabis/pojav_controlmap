@@ -360,11 +360,11 @@ mDrawerDataList:
         isSwipeable: false
         isToggle: false
         keycodes:
-          - 75
+          - 90
           - 0
           - 0
           - 0
-        name: K
+        name: Z
         opacity: 1
         passThruEnabled: false
         strokeColor: -1
@@ -473,6 +473,282 @@ mDrawerDataList:
           - 0
           - 0
         name: L
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          (${screen_width} - (px(80.0) / 100.0 * ${preferred_scale})) +
+          (px(80.0) / 100.0 * ${preferred_scale}) - (px(50.0) / 100.0 *
+          ${preferred_scale}) - (px(50.0) / 100.0 * ${preferred_scale}) -
+          ${margin} - (px(50.0) / 100.0 * ${preferred_scale}) - ${margin} -
+          (px(50.0) / 100.0 * ${preferred_scale}) - ${margin} + (px(50.0) /
+          100.0 * ${preferred_scale}) + ${margin} - (px(50.0) / 100.0 *
+          ${preferred_scale}) - ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} - (px(50.0) / 100.0 *
+          ${preferred_scale}) - ${margin} - ${width} - ${margin}
+        dynamicY: >-
+          0.102511965 * ${screen_height} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 89
+          - 0
+          - 0
+          - 0
+        name: 'Y'
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          0.0059465733 * ${screen_width} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin}
+        dynamicY: >-
+          0.123316415 * ${screen_height} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 70
+          - 0
+          - 0
+          - 0
+        name: F
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          0.0059465733 * ${screen_width} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin}
+        dynamicY: >-
+          0.123316415 * ${screen_height} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 79
+          - 0
+          - 0
+          - 0
+        name: O
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          0.0059465733 * ${screen_width} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin}
+        dynamicY: >-
+          0.123316415 * ${screen_height} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 87
+          - 0
+          - 0
+          - 0
+        name: W
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: 0.0059465733 * ${screen_width}
+        dynamicY: >-
+          0.123316415 * ${screen_height} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 84
+          - 0
+          - 0
+          - 0
+        name: T
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          0.0059465733 * ${screen_width} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin}
+        dynamicY: 0.123316415 * ${screen_height}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 69
+          - 0
+          - 0
+          - 0
+        name: E
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          0.0059465733 * ${screen_width} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin}
+        dynamicY: 0.123316415 * ${screen_height}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 68
+          - 0
+          - 0
+          - 0
+        name: D
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: 0.0059465733 * ${screen_width}
+        dynamicY: 0.123316415 * ${screen_height}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 65
+          - 0
+          - 0
+          - 0
+        name: A
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          0.0059465733 * ${screen_width} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin}
+        dynamicY: 0.123316415 * ${screen_height}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 83
+          - 0
+          - 0
+          - 0
+        name: S
+        opacity: 1
+        passThruEnabled: false
+        strokeColor: -1
+        strokeWidth: 0
+        width: 50
+      - bgColor: 1291845632
+        cornerRadius: 0
+        displayInGame: true
+        displayInMenu: true
+        dynamicX: >-
+          (${screen_width} - (px(80.0) / 100.0 * ${preferred_scale})) +
+          (px(80.0) / 100.0 * ${preferred_scale}) - (px(50.0) / 100.0 *
+          ${preferred_scale}) - (px(50.0) / 100.0 * ${preferred_scale}) -
+          ${margin} - (px(50.0) / 100.0 * ${preferred_scale}) - ${margin} -
+          (px(50.0) / 100.0 * ${preferred_scale}) - ${margin} + (px(50.0) /
+          100.0 * ${preferred_scale}) + ${margin} - (px(50.0) / 100.0 *
+          ${preferred_scale}) - ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) / 100.0 *
+          ${preferred_scale}) + ${margin} - ${width} - ${margin}
+        dynamicY: >-
+          0.102511965 * ${screen_height} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin} + (px(50.0) /100.0 *
+          ${preferred_scale}) + ${margin}
+        height: 50
+        isDynamicBtn: false
+        isHideable: true
+        isSwipeable: false
+        isToggle: false
+        keycodes:
+          - 88
+          - 0
+          - 0
+          - 0
+        name: X
         opacity: 1
         passThruEnabled: false
         strokeColor: -1

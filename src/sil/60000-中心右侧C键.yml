@@ -1,0 +1,23 @@
+mControlDataList:
+  - bgColor: 1291845632
+    cornerRadius: 0
+    displayInGame: true
+    displayInMenu: false
+    dynamicX: 0.5 * ${screen_width}
+    dynamicY: 0.17 * ${screen_height}
+    width: 55
+    height: 55
+    isDynamicBtn: false
+    isHideable: true
+    isSwipeable: false
+    isToggle: true
+    keycodes:
+      - 67
+      - 0
+      - 0
+      - 0
+    name: ""
+    opacity: 0
+    passThruEnabled: true
+    strokeColor: -1
+    strokeWidth: 0

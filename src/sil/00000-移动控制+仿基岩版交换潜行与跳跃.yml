@@ -21,7 +21,7 @@ mControlDataList:
       - 0
       - 0
     name: ◸
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -43,7 +43,7 @@ mControlDataList:
       - 0
       - 0
     name: △
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -64,7 +64,7 @@ mControlDataList:
       - 0
       - 0
     name: ◹
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -86,7 +86,7 @@ mControlDataList:
       - 0
       - 0
     name: ◁
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -108,7 +108,7 @@ mControlDataList:
       - 0
       - 0
     name: ''
-    opacity: 0
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -130,7 +130,7 @@ mControlDataList:
       - 0
       - 0
     name: ▣
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -152,7 +152,7 @@ mControlDataList:
       - 0
       - 0
     name: ▷
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -174,7 +174,7 @@ mControlDataList:
       - 0
       - 0
     name: ◺
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -196,7 +196,7 @@ mControlDataList:
       - 0
       - 0
     name: ▽
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -218,7 +218,7 @@ mControlDataList:
       - 0
       - 0
     name: ◿
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -241,7 +241,7 @@ mControlDataList:
       - 0
       - 0
     name: ◌
-    opacity: 1
+    opacity: 0.5
     strokeColor: -1
     strokeWidth: 0
     isDynamicBtn: false
@@ -263,7 +263,7 @@ mControlDataList:
       - 0
       - 0
     name: ""
-    opacity: 1
+    opacity: 0.5
     strokeColor: -1
     strokeWidth: 0
     isDynamicBtn: false
@@ -271,7 +271,7 @@ mControlDataList:
     cornerRadius: 0
     displayInGame: true
     displayInMenu: false
-    dynamicX: ${right} - 0.08 * ${screen_width}
+    dynamicX: ${right} - 0.09 * ${screen_width}
     dynamicY: 0.58 * ${screen_height} - ${width} / 2
     height: 30
     width: 30

@@ -27,7 +27,7 @@ mControlDataList:
     name: |-
       _
       ↓
-    opacity: 1
+    opacity: 0.2
     passThruEnabled: true
     strokeColor: -1
     strokeWidth: 0
@@ -54,7 +54,7 @@ mControlDataList:
       - 0
       - 0
     name: SEC
-    opacity: 0.8
+    opacity: 0.2
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -82,7 +82,7 @@ mControlDataList:
       - 0
       - 0
     name: PRI
-    opacity: 0.79
+    opacity: 0.2
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -110,7 +110,7 @@ mControlDataList:
       - 0
       - 0
     name: Mouse
-    opacity: 1
+    opacity: 0.0
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -134,7 +134,7 @@ mControlDataList:
       - 0
       - 0
     name: Debug
-    opacity: 1
+    opacity: 0.10
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -158,7 +158,7 @@ mControlDataList:
       - 0
       - 0
     name: 3rd
-    opacity: 1
+    opacity: 0.10
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -183,7 +183,7 @@ mControlDataList:
       - 0
       - 0
     name: GUI
-    opacity: 1
+    opacity: 0.05
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -208,7 +208,7 @@ mControlDataList:
       - 0
       - 0
     name: GUI
-    opacity: 1
+    opacity: 0.05
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0

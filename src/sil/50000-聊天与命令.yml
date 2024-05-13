@@ -17,7 +17,7 @@ mControlDataList:
       - 0
       - 0
     name: Enter
-    opacity: 1
+    opacity: 0.30
     passThruEnabled: false
     strokeColor: -1
     strokeWidth: 0
@@ -45,7 +45,7 @@ mDrawerDataList:
         - 0
         - 0
       name: CHATMISC
-      opacity: 1
+      opacity: 0.30
       passThruEnabled: false
       strokeColor: -1
       strokeWidth: 0
@@ -71,7 +71,7 @@ mDrawerDataList:
           - 0
           - 0
         name: /
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -108,7 +108,7 @@ mDrawerDataList:
           - 0
           - 0
         name: TAB↓
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -135,7 +135,7 @@ mDrawerDataList:
           - 0
           - 0
         name: ↑
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -162,7 +162,7 @@ mDrawerDataList:
           - 0
           - 0
         name: TAB↑
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -189,7 +189,7 @@ mDrawerDataList:
           - 0
           - 0
         name: →|
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -222,7 +222,7 @@ mDrawerDataList:
           - 0
           - 0
         name: ←
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -249,7 +249,7 @@ mDrawerDataList:
           - 0
           - 0
         name: ↓
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -276,7 +276,7 @@ mDrawerDataList:
           - 0
           - 0
         name: →
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -303,7 +303,7 @@ mDrawerDataList:
           - 0
           - 0
         name: '|←'
-        opacity: 1
+        opacity: 0.30
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0

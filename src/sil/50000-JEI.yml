@@ -20,7 +20,7 @@ mDrawerDataList:
           - 0
           - 0
         name: HID
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -42,7 +42,7 @@ mDrawerDataList:
           - 0
           - 0
         name: USE
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -64,7 +64,7 @@ mDrawerDataList:
           - 0
           - 0
         name: REP
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -86,7 +86,7 @@ mDrawerDataList:
           - 0
           - 0
         name: BACK
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -108,7 +108,7 @@ mDrawerDataList:
           - 0
           - 0
         name: RB
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -130,7 +130,7 @@ mDrawerDataList:
           - 0
           - 0
         name: PR
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -152,7 +152,7 @@ mDrawerDataList:
           - 0
           - 0
         name: LK
-        opacity: 1
+        opacity: 0.50
         passThruEnabled: false
         strokeColor: -1
         strokeWidth: 0
@@ -176,7 +176,7 @@ mDrawerDataList:
         - 0
         - 0
       name: JEI
-      opacity: 1
+      opacity: 0.50
       passThruEnabled: false
       strokeColor: -1
       strokeWidth: 0
